@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "generated_by": "Decode Vision Model Registry",
+  "models": [
+    {
+      "id": "digit-cnn-mnist",
+      "name": "Decode Vision DigitNet (MNIST)",
+      "task": "Handwritten Digit Classification (0-9)",
+      "source": "Trained locally on MNIST (Yann LeCun et al.)",
+      "version": "1.0.0",
+      "license": "MIT (weights) / CC-BY-SA-3.0 equivalent academic benchmark",
+      "intended_use": "Single and segmented multi-digit handwritten number recognition",
+      "input_requirements": "1x28x28 normalized grayscale tensor, white ink on black canvas",
+      "file_path": "models/weights/digit_cnn_mnist.pt",
+      "sha256": "a8954083d0e3d6c7d03d761f471cec863cf33df31fc50311f32aea2f82c6264a",
+      "size_bytes": 6859178,
+      "status": "ready",
+      "known_limitations": "Trained on isolated centered digits; touching or heavily skewed digits depend on connected-component segmentation."
+    },
+    {
+      "id": "character-cnn-emnist52",
+      "name": "Decode Vision CharacterNet (EMNIST ByClass A-Z, a-z)",
+      "task": "Case-sensitive English Character Classification (52 classes)",
+      "source": "Trained locally on EMNIST ByClass filtered to 52 letter classes (Cohen et al., NIST SD19)",
+      "version": "1.0.0",
+      "license": "MIT (weights) / NIST Public Domain dataset",
+      "intended_use": "Isolated uppercase (A-Z) and lowercase (a-z) handwritten English character classification",
+      "input_requirements": "1x28x28 normalized grayscale tensor, upright orientation, white ink on black canvas",
+      "file_path": "models/weights/character_cnn_emnist52.pt",
+      "sha256": "c5eec79efa877f5225b62b6a069e32b228ab1b2510f57715eed82830d1e9dc84",
+      "size_bytes": 4912769,
+      "status": "ready",
+      "known_limitations": "Case-ambiguous pairs (C/c, O/o, S/s, V/v, W/w, X/x, Z/z, I/l) and alphanumeric pairs (O/0, I/l, S/5, Z/2) exhibit intrinsic visual overlap without word context."
+    },
+    {
+      "id": "trocr-handwritten",
+      "name": "Microsoft TrOCR Small Handwritten",
+      "task": "Handwritten Word and Text Line Recognition (English HTR)",
+      "source": "https://huggingface.co/microsoft/trocr-small-handwritten",
+      "version": "1.0.0",
+      "license": "MIT",
+      "intended_use": "Offline English handwritten word and line transcription",
+      "input_requirements": "RGB text line or word crop processed by TrOCRProcessor (384x384 DeiT encoder)",
+      "file_path": "models/pretrained/trocr-handwritten",
+      "sha256": "75526c628e3a5dc61523ee115b0d12523eb3650ffec9d4e2df2004dc39ce2078",
+      "size_bytes": 252285518,
+      "status": "ready",
+      "known_limitations": "English text only; multi-line pages require upstream line segmentation; token scores reflect beam log-probabilities rather than calibrated certainty."
+    },
+    {
+      "id": "resnet18-imagenet1k",
+      "name": "Torchvision ResNet-18 Backbone",
+      "task": "Handwriting DNA Writer Feature Backbone",
+      "source": "PyTorch Torchvision Official Weights (ResNet18_Weights.IMAGENET1K_V1)",
+      "version": "IMAGENET1K_V1",
+      "license": "BSD-3-Clause",
+      "intended_use": "Transfer-learning visual backbone for offline Handwriting DNA writer identification training",
+      "input_requirements": "3x128x128 normalized handwriting patch tensors",
+      "file_path": "models/pretrained/resnet18-f37072fd.pth",
+      "sha256": "dafc0067fc4ba2c82af811f92b82c0553d533904926844d1116e94a85791a760",
+      "size_bytes": 46836811,
+      "status": "ready",
+      "known_limitations": "Transfer backbone only; requires user-consented writer samples and training before writer identification."
+    },
+    {
+      "id": "rapidocr-onnx",
+      "name": "RapidOCR PP-OCR ONNX Runtime Bundle",
+      "task": "Offline Printed Document OCR",
+      "source": "rapidocr-onnxruntime Python package (PaddleOCR Apache-2.0 converted ONNX weights)",
+      "version": "1.2.3+",
+      "license": "Apache-2.0",
+      "intended_use": "Local printed text detection and recognition in Toolkit Labs OCR",
+      "input_requirements": "BGR/RGB numpy array or image bytes",
+      "file_path": "bundled_in_package:rapidocr_onnxruntime",
+      "sha256": null,
+      "size_bytes": null,
+      "status": "ready",
+      "known_limitations": "Optimized for printed documents; handwritten pages should use the Handwriting Text Recognition (TrOCR) pipeline."
+    }
+  ],
+  "updated_at": "2026-12-18T04:19:58.116892+00:00"
+}

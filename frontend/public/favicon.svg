@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#060911"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" stroke="#1E293B" stroke-width="2"/>
+  <!-- Optical viewfinder corners -->
+  <path d="M14 22V14H22" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 14H50V22" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 42V50H22" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 50H50V42" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Stylized handwriting stroke + DNA neural node wave -->
+  <path d="M18 37C22 25 26 24 29 33C32 42 36 22 41 28C43.5 31 45 34 47 31" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29" cy="33" r="2.6" fill="#3B82F6"/>
+  <circle cx="41" cy="28" r="2.6" fill="#8B5CF6"/>
+</svg>

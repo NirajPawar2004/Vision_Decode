@@ -1,0 +1,218 @@
+{
+  "job_id": "train_829c300caf42",
+  "model_type": "both",
+  "status": "completed",
+  "device_requested": "auto",
+  "device_used": "CUDA",
+  "epochs": 10,
+  "current_epoch": 9,
+  "progress_percent": 100.0,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "train_loss": 0.0042,
+  "val_loss": 0.0007,
+  "train_accuracy": 0.9991,
+  "val_accuracy": 1.0,
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "open_set_threshold": 0.45,
+  "far_unknown": 0.0,
+  "frr_known": 0.0,
+  "elapsed_seconds": 60.6,
+  "eta_seconds": 0.0,
+  "gpu_memory_used_mb": 201.5,
+  "dataset_summary": {
+    "eligible_writers": 3,
+    "total_writers": 3,
+    "total_accepted_pages": 30,
+    "total_segments": 1664,
+    "min_pages_required": 10,
+    "can_train": true,
+    "reason": null,
+    "writers": [
+      {
+        "id": 1,
+        "writer_code": "WR-2612-498DE4",
+        "full_name": "Benchmark Profile A",
+        "accepted_pages": 10,
+        "segments": 576,
+        "consent_confirmed": true,
+        "is_draft": false,
+        "eligible": true
+      },
+      {
+        "id": 2,
+        "writer_code": "WR-2612-0A1526",
+        "full_name": "Benchmark Profile B",
+        "accepted_pages": 10,
+        "segments": 576,
+        "consent_confirmed": true,
+        "is_draft": false,
+        "eligible": true
+      },
+      {
+        "id": 3,
+        "writer_code": "WR-2612-314D36",
+        "full_name": "Benchmark Profile C",
+        "accepted_pages": 10,
+        "segments": 512,
+        "consent_confirmed": true,
+        "is_draft": false,
+        "eligible": true
+      }
+    ],
+    "writer_count": 3,
+    "train_pages": 18,
+    "val_pages": 6,
+    "test_pages": 6,
+    "train_patches": 1120,
+    "val_patches": 368,
+    "test_patches": 368,
+    "split_notes": "Page-level 70/15/15 split applied strictly before patch training/augmentation."
+  },
+  "metrics_history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3214,
+      "val_loss": 0.0471,
+      "train_accuracy": 0.917,
+      "val_accuracy": 0.9783,
+      "lr": 0.000976
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1022,
+      "val_loss": 0.2832,
+      "train_accuracy": 0.9732,
+      "val_accuracy": 0.913,
+      "lr": 0.000905
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0485,
+      "val_loss": 0.0005,
+      "train_accuracy": 0.9884,
+      "val_accuracy": 1.0,
+      "lr": 0.000794
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0112,
+      "val_loss": 0.0019,
+      "train_accuracy": 0.9964,
+      "val_accuracy": 1.0,
+      "lr": 0.000655
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.1106,
+      "val_loss": 0.0166,
+      "train_accuracy": 0.9786,
+      "val_accuracy": 1.0,
+      "lr": 0.0005
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.1192,
+      "val_loss": 0.0022,
+      "train_accuracy": 0.9759,
+      "val_accuracy": 1.0,
+      "lr": 0.000345
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0059,
+      "val_loss": 0.0007,
+      "train_accuracy": 0.9991,
+      "val_accuracy": 1.0,
+      "lr": 0.000206
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0147,
+      "val_loss": 0.0008,
+      "train_accuracy": 0.9964,
+      "val_accuracy": 1.0,
+      "lr": 9.5e-05
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0042,
+      "val_loss": 0.0007,
+      "train_accuracy": 0.9991,
+      "val_accuracy": 1.0,
+      "lr": 2.4e-05
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Benchmark Profile A",
+      "Benchmark Profile B",
+      "Benchmark Profile C"
+    ],
+    "matrix": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "per_writer_metrics": [
+    {
+      "writer_id": 1,
+      "writer_code": "WR-2612-498DE4",
+      "full_name": "Benchmark Profile A",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 2
+    },
+    {
+      "writer_id": 2,
+      "writer_code": "WR-2612-0A1526",
+      "full_name": "Benchmark Profile B",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 2
+    },
+    {
+      "writer_id": 3,
+      "writer_code": "WR-2612-314D36",
+      "full_name": "Benchmark Profile C",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 2
+    }
+  ],
+  "baseline_comparison": {
+    "model_name": "HOG + LBP + Geometric SVM (Baseline)",
+    "status": "completed",
+    "feature_dimensions": 1792,
+    "train_patches": 1120,
+    "eval_patches": 368,
+    "eval_pages": 6,
+    "patch_accuracy": 1.0,
+    "page_accuracy": 1.0,
+    "macro_precision": 1.0,
+    "macro_recall": 1.0,
+    "macro_f1": 1.0
+  },
+  "error_message": null,
+  "started_at": "2026-12-18 04:21:07.171209+00:00",
+  "finished_at": "2026-12-18 04:22:09.823514+00:00"
+}

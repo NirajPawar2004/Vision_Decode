@@ -1,0 +1,133 @@
+{
+  "model": "Decode Vision CharacterNet (EMNIST ByClass 52 Letters)",
+  "architecture": "CharacterResNetLight",
+  "dataset": "EMNIST ByClass filtered strictly to 52 English letter classes (A-Z, a-z)",
+  "split_methodology": "EMNIST ByClass letter samples split 90% train / 10% val (seed=42); evaluated on official EMNIST ByClass test split letters",
+  "sample_counts": {
+    "train": 317607,
+    "val": 35290,
+    "test": 58405
+  },
+  "training_params": {
+    "epochs": 10,
+    "batch_size": 256,
+    "optimizer": "AdamW",
+    "lr": 0.0012
+  },
+  "training_seconds": 1308.74,
+  "device_used": "cuda:0",
+  "test_accuracy": 0.8772,
+  "top3_accuracy": 0.9958,
+  "macro_precision": 0.8296,
+  "macro_recall": 0.7754,
+  "macro_f1": 0.7765,
+  "ambiguous_case_confusion_rates": {
+    "O_vs_o": {
+      "O_predicted_as_o": 0.0026,
+      "o_predicted_as_O": 0.9335
+    },
+    "S_vs_s": {
+      "S_predicted_as_s": 0.0017,
+      "s_predicted_as_S": 0.9108
+    },
+    "C_vs_c": {
+      "C_predicted_as_c": 0.0155,
+      "c_predicted_as_C": 0.9259
+    },
+    "Z_vs_z": {
+      "Z_predicted_as_z": 0.2155,
+      "z_predicted_as_Z": 0.2173
+    },
+    "I_vs_l": {
+      "I_predicted_as_l": 0.3784,
+      "l_predicted_as_I": 0.159
+    },
+    "V_vs_v": {
+      "V_predicted_as_v": 0.1796,
+      "v_predicted_as_V": 0.4316
+    },
+    "W_vs_w": {
+      "W_predicted_as_w": 0.1898,
+      "w_predicted_as_W": 0.1906
+    },
+    "X_vs_x": {
+      "X_predicted_as_x": 0.2778,
+      "x_predicted_as_X": 0.183
+    }
+  },
+  "latency_cpu_ms_per_sample": 2.173,
+  "latency_gpu_ms_per_sample": 1.002,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6344,
+      "val_loss": 0.4068,
+      "train_accuracy": 0.8011,
+      "val_accuracy": 0.8515
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4248,
+      "val_loss": 0.3841,
+      "train_accuracy": 0.8476,
+      "val_accuracy": 0.8583
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3997,
+      "val_loss": 0.3747,
+      "train_accuracy": 0.8541,
+      "val_accuracy": 0.8603
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3819,
+      "val_loss": 0.36,
+      "train_accuracy": 0.8585,
+      "val_accuracy": 0.865
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3695,
+      "val_loss": 0.357,
+      "train_accuracy": 0.862,
+      "val_accuracy": 0.8643
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3568,
+      "val_loss": 0.3419,
+      "train_accuracy": 0.8665,
+      "val_accuracy": 0.8703
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.3461,
+      "val_loss": 0.3355,
+      "train_accuracy": 0.8696,
+      "val_accuracy": 0.873
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3371,
+      "val_loss": 0.3301,
+      "train_accuracy": 0.8725,
+      "val_accuracy": 0.8746
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3282,
+      "val_loss": 0.3258,
+      "train_accuracy": 0.8752,
+      "val_accuracy": 0.8761
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.3236,
+      "val_loss": 0.3233,
+      "train_accuracy": 0.876,
+      "val_accuracy": 0.877
+    }
+  ],
+  "evaluated_at": "2026-12-18T04:19:57.802303+00:00"
+}

@@ -1,0 +1,5 @@
+# Decode Vision Backend Requirements (CPU-only Edition)
+# Install PyTorch CPU first via:
+#   uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+-r requirements.txt

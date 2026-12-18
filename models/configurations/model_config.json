@@ -1,0 +1,89 @@
+{
+  "version": "1.0.0",
+  "digit_recognition": {
+    "model_id": "decode-digit-cnn-v1",
+    "architecture": "DigitConvNet",
+    "input_size": [28, 28],
+    "channels": 1,
+    "num_classes": 10,
+    "classes": ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"],
+    "normalization": {
+      "mean": [0.1307],
+      "std": [0.3081]
+    },
+    "multi_digit_segmentation": true,
+    "weights_filename": "digit_cnn_mnist.pt"
+  },
+  "character_recognition": {
+    "model_id": "decode-char-cnn-v1",
+    "architecture": "CharacterResNetLight",
+    "dataset_split": "EMNIST ByClass (52 English Letter Classes A-Z, a-z)",
+    "input_size": [28, 28],
+    "channels": 1,
+    "num_classes": 52,
+    "classes": [
+      "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M",
+      "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z",
+      "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m",
+      "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"
+    ],
+    "orientation_fix": "transpose_2d",
+    "normalization": {
+      "mean": [0.1736],
+      "std": [0.3317]
+    },
+    "ambiguous_pairs": [
+      ["O", "0"],
+      ["O", "o"],
+      ["I", "l"],
+      ["S", "5"],
+      ["S", "s"],
+      ["Z", "2"],
+      ["Z", "z"],
+      ["C", "c"],
+      ["K", "k"],
+      ["P", "p"],
+      ["V", "v"],
+      ["W", "w"],
+      ["X", "x"]
+    ],
+    "weights_filename": "character_cnn_emnist52.pt"
+  },
+  "text_recognition": {
+    "model_id": "trocr-handwritten-local",
+    "hf_repo": "microsoft/trocr-small-handwritten",
+    "fallback_hf_repo": "microsoft/trocr-base-handwritten",
+    "local_dir_name": "trocr-handwritten",
+    "max_new_tokens": 64,
+    "num_beams": 4,
+    "supported_languages": ["en"]
+  },
+  "ocr_engine": {
+    "model_id": "rapidocr-onnxruntime",
+    "engine": "RapidOCR",
+    "supported_languages": ["en"]
+  },
+  "handwriting_dna": {
+    "baseline": {
+      "name": "HOG + LBP + Geometric SVM",
+      "hog_orientations": 9,
+      "hog_pixels_per_cell": [16, 16],
+      "lbp_radius": 2,
+      "lbp_points": 16
+    },
+    "primary": {
+      "name": "ResNet-18 Writer Embedding + Cosine Metric Head",
+      "backbone": "resnet18",
+      "embedding_dim": 256,
+      "patch_size": [128, 128],
+      "min_writers": 2,
+      "min_pages_per_writer": 10,
+      "recommended_pages_range": [10, 15],
+      "default_epochs": 25,
+      "default_batch_size": 16,
+      "default_learning_rate": 0.001,
+      "early_stopping_patience": 6,
+      "default_open_set_threshold": 0.68
+    }
+  }
+}

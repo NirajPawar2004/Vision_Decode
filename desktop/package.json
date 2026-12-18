@@ -1,0 +1,49 @@
+{
+  "name": "decode-vision-desktop",
+  "version": "1.0.0",
+  "description": "Decode Vision Windows Desktop Shell by Decode Labs",
+  "main": "main/main.js",
+  "private": true,
+  "author": "Decode Labs (Niraj Pawar, Sathirani Middya, Aachal Singh)",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --win dir",
+    "dist": "electron-builder --win dir"
+  },
+  "devDependencies": {
+    "electron": "^34.3.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.decodelabs.decodevision",
+    "productName": "Decode Vision",
+    "copyright": "Copyright © 2026 Decode Labs",
+    "directories": {
+      "output": "dist",
+      "buildResources": "resources"
+    },
+    "files": [
+      "main/**/*",
+      "preload/**/*",
+      "resources/loading.html",
+      "resources/icon.png",
+      "resources/icon.ico"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/frontend",
+        "to": "frontend"
+      },
+      {
+        "from": "resources/backend",
+        "to": "backend"
+      }
+    ],
+    "win": {
+      "target": "dir",
+      "icon": "resources/icon.ico",
+      "signAndEditExecutable": false
+    }
+  }
+}
