@@ -167,7 +167,7 @@ export const DownloadDesktopModal: React.FC = () => {
   if (!downloadModalOpen) return null
 
   const releasesUrl =
-    import.meta.env.VITE_GITHUB_RELEASES_URL || 'https://github.com/NirajPawar77/decode-vision/releases'
+    import.meta.env.VITE_GITHUB_RELEASES_URL || 'https://github.com/NirajPawar2004/Vision_Decode/releases'
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-sm">

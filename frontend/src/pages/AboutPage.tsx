@@ -9,7 +9,7 @@ const DEVELOPERS = [
 ]
 
 export const AboutPage: React.FC = () => {
-  const repoUrl = import.meta.env.VITE_GITHUB_REPO_URL || 'https://github.com/NirajPawar77/decode-vision'
+  const repoUrl = import.meta.env.VITE_GITHUB_REPO_URL || 'https://github.com/NirajPawar2004/Vision_Decode'
 
   return (
     <div className="space-y-6">
